@@ -1,0 +1,41 @@
+{
+ "title": "Curiosidades do universo",
+ "total_duration_seconds": 44.14,
+ "sections": [
+  {
+   "id": "s1",
+   "label": "Cena 1",
+   "text": "Em Vênus, um dia dura mais que um ano. Mas o mais estranho é o último: quase todo o universo é um mistério. Ele leva 243 dias da Terra para girar em torno de si. E só 225 para dar a volta no Sol.",
+   "start_seconds": 0,
+   "end_seconds": 14.551
+  },
+  {
+   "id": "s2",
+   "label": "Cena 2",
+   "text": "A luz do Sol demora uns 8 minutos e 20 segundos para alcançar a Terra. Você sempre vê o Sol do passado.",
+   "start_seconds": 14.551,
+   "end_seconds": 21.561
+  },
+  {
+   "id": "s3",
+   "label": "Cena 3",
+   "text": "Imagine uma estrela de nêutrons. Um cubinho de açúcar feito dela pesaria cerca de 1 bilhão de toneladas.",
+   "start_seconds": 21.561,
+   "end_seconds": 28.826
+  },
+  {
+   "id": "s4",
+   "label": "Cena 4",
+   "text": "E tudo o que conhecemos, estrelas, planetas e você, é só 5% do universo. O resto é matéria escura e energia escura. E ninguém sabe o que são.",
+   "start_seconds": 28.826,
+   "end_seconds": 39.4
+  },
+  {
+   "id": "s5",
+   "label": "Cena 5",
+   "text": "Qual dessas você não sabia? Comenta aí.",
+   "start_seconds": 39.4,
+   "end_seconds": 44.14
+  }
+ ]
+}

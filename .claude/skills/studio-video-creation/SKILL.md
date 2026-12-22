@@ -11,6 +11,15 @@ O estúdio serve a vários canais, cada um com sua finalidade. Antes de produzir
 
 Caminhos abaixo são relativos à raiz do projeto. `PY` = `D:\Edicao de video\exemplos18\py\Scripts\python.exe`.
 
+## Painel (Backlot)
+
+Em todo **vídeo novo**, depois de criar a pasta (passo 4): `PY B abrir <pasta>`, com `B` = `.claude/skills/studio-video-creation/backlot.py`. É o Backlot do OpenMontage (`D:\3d\OpenMontage`, só ler) mostrando a pasta `videos/`, em http://127.0.0.1:4751. Se falhar, siga sem ele.
+
+- Ao começar e ao terminar cada etapa: `PY B etapa <pasta> <etapa> <status> [dados.json]`. Etapas: `research` (pauta e fatos), `proposal` (estilos), `idea` (brief), `script`, `scene_plan`, `assets` (voz, imagens, música), `edit`, `compose` (render), `publish`. Status: `in_progress`, `awaiting_human`, `completed`, `failed`.
+- `dados.json` é `{nome_do_artifact: conteúdo}`: `script` = `{"title", "total_duration_seconds", "sections": [{"id", "label", "text", "start_seconds", "end_seconds"}]}`.
+- O painel só mostra; perguntas e aprovações são no chat. Roteiro para aprovar: `script awaiting_human` antes de produzir.
+- Vídeo pronto (com `fontes/timeline.json` no formato do estúdio): `PY B importar <pasta>` preenche roteiro, tira de cenas e MP4.
+
 ## Fluxo
 
 Faça só as perguntas que mudam o resultado (assunto, curto ou longo, há gravação?). O resto, decida e diga.

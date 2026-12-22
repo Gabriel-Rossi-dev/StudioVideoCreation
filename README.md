@@ -2,6 +2,14 @@
 
 Estúdio de criação de vídeos operado com o Claude Code: pauta, roteiro com fatos conferidos, estilo, narração, animação, revisão e entrega. Para qualquer pedido de vídeo, o Claude usa a skill `studio-video-creation`.
 
+## Painel
+
+A produção aparece no Backlot, o painel do [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (AGPL-3.0, instalado à parte):
+
+```powershell
+python .claude/skills/studio-video-creation/backlot.py abrir
+```
+
 ## Estrutura
 
 | Caminho | Conteúdo |

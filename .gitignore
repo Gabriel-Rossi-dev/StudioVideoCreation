@@ -9,6 +9,8 @@ videos/*/audio/
 videos/**/stills/
 videos/**/events.json
 videos/**/mux.sh
+videos/*/renders/
+videos/*/assets/
 videos/**/.hyperframes/
 # amostras e versão descartada
 videos/**/amostras-de-voz/
