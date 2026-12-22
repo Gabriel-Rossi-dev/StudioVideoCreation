@@ -1,0 +1,16 @@
+# terceiros: licenças próprias, ver README
+biblioteca/
+.claude/skills/*
+!.claude/skills/studio-video-creation/
+.claude/settings.local.json
+# gerados de novo pelos scripts
+__pycache__/
+videos/*/audio/
+videos/**/stills/
+videos/**/events.json
+videos/**/mux.sh
+videos/**/.hyperframes/
+# amostras e versão descartada
+videos/**/amostras-de-voz/
+videos/**/versao-voz-antiga.mp4
+.env*

@@ -1,0 +1,12 @@
+1
+00:00:00,400 --> 00:00:01,933
+Este é o seu estúdio.
+
+2
+00:00:02,283 --> 00:00:05,812
+Cento e vinte e nove estilos e vinte e seis elementos.
+
+3
+00:00:06,162 --> 00:00:07,683
+Escolha um e comece.
+
