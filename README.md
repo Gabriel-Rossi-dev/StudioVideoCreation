@@ -10,6 +10,10 @@ A produção aparece no Backlot, o painel do [OpenMontage](https://github.com/Op
 python .claude/skills/studio-video-creation/backlot.py abrir
 ```
 
+![Biblioteca do Backlot com os vídeos do estúdio](docs/backlot-biblioteca.png)
+
+![Projeto no Backlot: etapas, roteiro e cenas](docs/backlot-projeto.png)
+
 ## Estrutura
 
 | Caminho | Conteúdo |
