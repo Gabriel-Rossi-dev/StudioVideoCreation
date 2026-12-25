@@ -24,14 +24,6 @@ python .claude/skills/studio-video-creation/backlot.py abrir
 | `videos/` | Uma pasta por vídeo: `BRIEF.md`, `fontes/`, `saida/` |
 | `studio.py` | Catálogo, busca de estilos e criação de projetos |
 
-## Vídeos
-
-| Pasta | Assunto |
-|---|---|
-| `videos/2026-12-22-curiosidades-de-caminhao` | Curto vertical em desenho técnico, voz Antonio |
-| `videos/2026-12-22-curiosidades-do-universo` | Curto vertical, voz Piper |
-| `videos/2026-12-22-teste-do-estudio` | Teste do fluxo |
-
 ## O que não está no repositório
 
 A biblioteca de estilos e as skills de terceiros têm licenças próprias e não são redistribuídas aqui. Baixe nas fontes:

@@ -33,11 +33,22 @@ A finalidade decide a medida de sucesso:
 - [ ] Referências servem para aprender a receita, não para copiar.
 - [ ] Fatos e números conferidos na fonte original; o mesmo número no título, na fala e na descrição.
 
+## Plano de criação (obrigatório, longos e curtos)
+
+**Nunca produzir o vídeo completo sem prévia aprovada:** primeiro o roteiro, depois uma amostra curta renderizada (cerca de 25 s). Só então o longo e os curtos.
+
+Todo vídeo começa por um plano, mostrado ao usuário. Nada é narrado, renderizado ou finalizado antes da resposta dele.
+
+- [ ] Tema, por que agora, formato (longo e curtos) e prazo.
+- [ ] **Perguntar sempre sobre o gancho:** trazer os melhores exemplos (no mínimo 3, para o longo e para cada curto) e esperar a escolha.
+- [ ] **Perguntar sempre sobre a miniatura:** trazer exemplos em imagem (no mínimo 3) e esperar a escolha.
+- [ ] Estrutura do roteiro, estilo visual, fontes e o que ainda falta conferir.
+
 ## 3. Roteiro
 
 | Parte | Função |
 |---|---|
-| Primeiro segundo | A cena, pergunta ou resultado mais forte. Sem vinheta antes |
+| Primeiro segundo | O momento mais chocante, falando com o espectador (ver **Gancho**). Sem vinheta antes |
 | Até 15 s | O que vem e por que ficar |
 | Meio | Uma ideia por vez, cada uma puxando a próxima |
 | Fim | Entregar o prometido e indicar um único próximo passo |
@@ -45,8 +56,22 @@ A finalidade decide a medida de sucesso:
 - [ ] Três versões do primeiro segundo; escolher a melhor.
 - [ ] Sem som, o começo ainda se entende.
 - [ ] Ler em voz alta e cortar o que não faz falta.
+- [ ] Linguagem natural, no meio-termo, combinando com a voz: sem gíria pesada ("tá", "tava", "tô") e sem palavra de livro ("coube a mim", "achei graça", "nem sequer"). "Pra" pode.
 
-Moldes por tipo de vídeo:
+### Gancho (regra obrigatória, também no `CLAUDE.md`)
+
+- [ ] Gancho **chamativo, quase exagerado**, em vídeo longo e curto: número forte, alerta, urgência. O exagero é de tom: o fato e o número são verdadeiros e conferidos.
+- [ ] Tema sem informação concreta (mitos, mistérios): o gancho pergunta, ou afirma o que as histórias dizem deixando claro de onde vem ("Platão contou que..."), e o vídeo explica, durante ou no fim, o que há de verdade.
+- [ ] O usuário escolhe o gancho antes da produção (ver **Plano de criação**).
+- [ ] Abrir pelo momento mais chocante (poucos segundos) e **só depois** começar a história.
+- [ ] Conversar com o espectador: falar com "você", com pergunta, ordem ou aviso.
+- [ ] Palavra ou imagem solta, sem contexto, não é gancho.
+- [ ] O texto do gancho aparece na tela desde o primeiro quadro.
+- [ ] Vale acima dos moldes abaixo e dos prompts de estilo, em todo episódio de série.
+
+Exemplo que funciona: uma ordem direta ("Conte quem está aí com você. Agora."), uma pausa e só então a história. Não funciona: apresentar o personagem antes ou abrir com uma palavra solta.
+
+Moldes por tipo de vídeo (começam depois do gancho):
 
 | Tipo | Ordem |
 |---|---|
@@ -88,7 +113,10 @@ Moldes por tipo de vídeo:
 
 ## 8. Publicação e medição
 
-- [ ] Título claro que o vídeo cumpre; miniatura com uma cena ou resultado e até 3 palavras (fazer 3).
+- [ ] Título claro que o vídeo cumpre.
+- [ ] Miniatura **chamativa, quase exagerada**, em vídeo longo e curto: número ou palavra enorme, cor de alerta, alto contraste, poucas palavras. Fazer ao menos 3 e o usuário escolhe; o que ela afirma é verdadeiro.
+- [ ] O **primeiro quadro do vídeo é igual à miniatura** (longo e curto), por cerca de 0,25 s. Colocar já na primeira renderização, para não refazer e gastar à toa.
+- [ ] Nos curtos, a capa continua na tela durante toda a frase do gancho, com a legenda passando por cima.
 - [ ] Descrição com resumo, capítulos, créditos e fontes.
 - [ ] Playlist e tela final para o próximo; curtos apontando para o longo.
 - [ ] Marcações de público infantil e de IA (seção 9).
@@ -139,7 +167,7 @@ Fontes: [mudanças](https://support.google.com/youtube/answer/12843009), [requis
 - [ ] Cumpre a finalidade e a promessa do perfil do canal.
 - [ ] Assisti inteiro no celular.
 - [ ] Sem erro de texto ou número, corte no meio de palavra ou tela vazia.
-- [ ] O primeiro segundo é o melhor que consigo fazer.
+- [ ] O gancho abre pelo mais chocante, fala com o espectador e vem antes da história.
 - [ ] Tem algo que só este canal tem.
 - [ ] Direitos e, se for o caso, monetização conferidos.
 - [ ] O que ainda melhora um pouco, foi feito.

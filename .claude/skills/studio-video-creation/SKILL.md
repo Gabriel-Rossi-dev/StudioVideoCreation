@@ -13,7 +13,7 @@ Caminhos abaixo são relativos à raiz do projeto. `PY` = `D:\Edicao de video\ex
 
 ## Painel (Backlot)
 
-Em todo **vídeo novo**, depois de criar a pasta (passo 4): `PY B abrir <pasta>`, com `B` = `.claude/skills/studio-video-creation/backlot.py`. É o Backlot do OpenMontage (`D:\3d\OpenMontage`, só ler) mostrando a pasta `videos/`, em http://127.0.0.1:4751. Se falhar, siga sem ele.
+Em todo **vídeo novo**, depois de criar a pasta (passo 4): `PY B abrir <pasta>` (`<pasta>` é só o nome, sem `videos/`), com `B` = `.claude/skills/studio-video-creation/backlot.py`. É o Backlot do OpenMontage (`D:\3d\OpenMontage`, só ler) mostrando a pasta `videos/`, em http://127.0.0.1:4751. Se falhar, siga sem ele.
 
 - Ao começar e ao terminar cada etapa: `PY B etapa <pasta> <etapa> <status> [dados.json]`. Etapas: `research` (pauta e fatos), `proposal` (estilos), `idea` (brief), `script`, `scene_plan`, `assets` (voz, imagens, música), `edit`, `compose` (render), `publish`. Status: `in_progress`, `awaiting_human`, `completed`, `failed`.
 - `dados.json` é `{nome_do_artifact: conteúdo}`: `script` = `{"title", "total_duration_seconds", "sections": [{"id", "label", "text", "start_seconds", "end_seconds"}]}`.
@@ -21,6 +21,8 @@ Em todo **vídeo novo**, depois de criar a pasta (passo 4): `PY B abrir <pasta>`
 - Vídeo pronto (com `fontes/timeline.json` no formato do estúdio): `PY B importar <pasta>` preenche roteiro, tira de cenas e MP4.
 
 ## Fluxo
+
+**Prévia antes de produzir (obrigatório):** plano com ganchos e miniaturas → roteiro aprovado → amostra curta (cerca de 25 s) aprovada → só então o vídeo completo e os curtos. Nenhum passo é pulado, mesmo que o usuário já tenha escolhido gancho e miniatura. Ao refazer o visual, gere arquivos novos e mantenha os anteriores para comparar.
 
 Faça só as perguntas que mudam o resultado (assunto, curto ou longo, há gravação?). O resto, decida e diga.
 
@@ -31,10 +33,11 @@ Faça só as perguntas que mudam o resultado (assunto, curto ou longo, há grava
 | 3. Estilo | `PY studio.py buscar <termos>` ou `biblioteca/CATALOGO.md`; mostre 3 opções com o motivo. Um estilo principal; elementos entram como detalhe | catálogo |
 | 4. Projeto | `PY studio.py novo <nome> --estilo <id> --formato longo\|curto` e preencher o `BRIEF.md` | |
 | 5. Roteiro | Fatos conferidos na fonte (salvar em `fontes/`); gancho; 3 versões do primeiro segundo; revisar o texto | `humanizer` (escrita para inglês: em português use só as regras de estrutura) |
-| 6. Produção | Ler o prompt do estilo inteiro e segui-lo; escolher o motor abaixo | |
-| 7. Som | Voz do usuário quando houver; senão a voz padrão do idioma (ver **Voz padrão**). Música com licença ou gerada em código. -14 LUFS | `media-use` |
-| 8. Revisão | Quadros em folha de contato, ritmo, texto, área segura; assistir a própria entrega | `motion-design`, `watch` no arquivo final, `impeccable` para telas em HTML |
-| 9. Entrega | MP4 + `.srt` em `saida/`; título, descrição com fontes e créditos; miniatura | |
+| 6. Prévia | Mostrar o roteiro e renderizar uma amostra curta; esperar a aprovação dos dois | |
+| 7. Produção | Ler o prompt do estilo inteiro e segui-lo; escolher o motor abaixo | |
+| 8. Som | Voz do usuário quando houver; senão a voz padrão do idioma (ver **Voz padrão**). Música com licença ou gerada em código. -14 LUFS | `media-use` |
+| 9. Revisão | Quadros em folha de contato, ritmo, texto, área segura; assistir a própria entrega | `motion-design`, `watch` no arquivo final, `impeccable` para telas em HTML |
+| 10. Entrega | MP4 + `.srt` em `saida/`; título, descrição com fontes e créditos; miniatura | |
 
 ## Motor
 
@@ -51,7 +54,7 @@ Faça só as perguntas que mudam o resultado (assunto, curto ou longo, há grava
 
 Motor Lemo no Windows (núcleo já instalado em `biblioteca/lemo`, rodar no Git Bash a partir dessa pasta): antes, `export PLAYWRIGHT_CHROME="D:/Edicao de video/exemplos18/web/node_modules/.remotion/chrome-headless-shell/158.0.8127.2-remotion-v3/win64/chrome-headless-shell-win64/chrome-headless-shell.exe"`. Cada demo baixa as próprias fontes (`demo/tools/fonts.sh`). Para narrar, use as vozes de **Voz padrão** (a narração própria das demos do Lemo não está instalada).
 
-Exemplo pronto do fluxo (voz, HyperFrames, -14 LUFS, SRT): `videos/2026-12-22-teste-do-estudio/fontes/montar.py`.
+Exemplo pronto do fluxo (voz, HyperFrames, -14 LUFS, SRT): `.claude/skills/studio-video-creation/exemplos/montar.py` (copiar para `fontes/` do vídeo).
 
 Instalações reaproveitadas: Node e projetos Remotion em `exemplos18\web`, WhisperX em `exemplos18\whisper`, voz Piper em `exemplos18\mar\voz`, HyperFrames com `npx hyperframes`, FFmpeg no PATH.
 
@@ -64,7 +67,7 @@ Material próprio de um canal (personagens, gravações) fica indicado no perfil
 `pt-BR-AntonioNeural` (edge-tts, já instalado no `PY`), aprovada pelo usuário em 22/12/2026.
 
 - É online: o texto da narração vai para a Microsoft. Isso está autorizado para roteiros de vídeo; com texto sigiloso ou com dados pessoais, pergunte antes ou use a Piper (também serve sem internet).
-- Código pronto (função `sintetizar`, corta o silêncio das pontas e gera WAV): `videos/2026-12-22-curiosidades-de-caminhao/fontes/voz.py`.
+- Código pronto (função `sintetizar`, corta o silêncio das pontas e gera WAV): `.claude/skills/studio-video-creation/exemplos/voz.py` (copiar a função para `fontes/` do vídeo).
 - Números por extenso na fala, algarismos na legenda. Nome estrangeiro: escreva como se lê só na fala (ex.: fala "Beláz", legenda "BelAZ").
 - O serviço às vezes estoura o tempo: tente de novo, até 3 vezes.
 - Citar na descrição que a narração é voz sintética.

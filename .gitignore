@@ -16,3 +16,8 @@ videos/**/.hyperframes/
 videos/**/amostras-de-voz/
 videos/**/versao-voz-antiga.mp4
 .env*
+videos/**/film/data/
+# canais e produções ficam só no computador
+canais/*
+!canais/_modelo.md
+videos/
