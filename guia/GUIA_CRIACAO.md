@@ -82,6 +82,17 @@ Moldes por tipo de vídeo (começam depois do gancho):
 | Lista ou comparação | critério, itens do bom ao melhor, veredito |
 | Produto | problema, demonstração real, prova, chamada |
 
+### Curtos: práticas para testar (não comprovadas)
+
+Vêm de [um vídeo de criador](https://youtu.be/XgrFWGSuQAU) (O Milionário), sem confirmação do YouTube.
+
+- [ ] Falar desde o primeiro segundo, sem logo, apresentação ou explicação antes do impacto.
+- [ ] Primeiro quadro claro, que se entende de relance.
+- [ ] Cortar os respiros; sem tela preta nem despedida no fim.
+- [ ] Usar o melhor curto do canal como referência para os próximos, mudando o conteúdo.
+
+Referências dele para ler no Studio, úteis para comparar os próprios vídeos entre si, **não são regra**: cerca de 70% continuam depois dos 2 primeiros segundos; retenção média acima de 65%; replay de 15 a 25%. O próprio vídeo também cita 80% de retenção, então os números não fecham. As "bolhas" de público com tamanhos fixos que ele descreve ficaram de fora por falta de prova.
+
 ## 4. Estilo visual
 
 - [ ] Escolher no catálogo (`python studio.py buscar <termos>`) pelo assunto e pelo público, não pela novidade.
@@ -138,6 +149,8 @@ Para anúncios: **1.000 inscritos** e mais uma das metas.
 - A partir de 01/02/2027, ganhar com Shorts exige manter 10 milhões de views a cada 90 dias; o canal se mantém ativo com 2 longos ou 5 Shorts a cada 90 dias, entre outros critérios.
 - Vídeos de 8 minutos ou mais podem ter anúncio no meio. Só passar disso quando o assunto sustenta.
 - Também exige país atendido (o Brasil é), nenhum aviso ativo, verificação em duas etapas, recursos avançados e AdSense.
+
+**Curto paga pouco.** Nas telas de um canal brasileiro (um exemplo só, não é tabela): 30,3 milhões de views renderam R$ 4.012 e 16 milhões, R$ 1.359, cerca de R$ 0,09 a 0,13 por mil views. Usar o curto para levar ao longo.
 
 **Não é pago** (avaliado no canal inteiro):
 - Conteúdo repetitivo ou de produção em massa: mesma situação e mesmo final, slideshow de molde, IA em modelo genérico. Série com história própria a cada vídeo pode.
