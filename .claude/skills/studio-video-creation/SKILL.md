@@ -41,7 +41,7 @@ Faça só as perguntas que mudam o resultado (assunto, curto ou longo, há grava
 | 9. Revisão | Quadros em folha de contato, ritmo, texto, área segura; assistir a própria entrega | `motion-design`, `watch` no arquivo final, `impeccable` para telas em HTML |
 | 10. Entrega | MP4 + `.srt` em `saida/`; título, descrição com fontes e créditos; miniatura | |
 
-**Voz paga ou de cota limitada:** produza e ajuste o vídeo inteiro (roteiro, imagens, vídeos, quadros) com a voz gratuita. Só gere a voz final quando o vídeo estiver aprovado e faltar apenas o áudio.
+**Voz de teste e voz final (português):** a melhor voz é a do Google (Gemini TTS, no AI Studio, plano gratuito com cota diária), e é a voz do vídeo publicado. Testes, amostras, revisões e ajustes usam a da Microsoft (ver **Voz padrão**), que não tem essa cota. Produza o vídeo inteiro (roteiro, imagens, vídeos, quadros) com a da Microsoft e só gere a do Google quando o vídeo estiver aprovado e faltar apenas o áudio. A voz do Google escolhida para cada canal fica no perfil dele.
 
 ## Vídeos de explicação: imagens, dados e ritmo
 
@@ -80,7 +80,7 @@ Material próprio de um canal (personagens, gravações) fica indicado no perfil
 
 ### Português
 
-`pt-BR-AntonioNeural` (edge-tts, já instalado no `PY`), aprovada pelo usuário em 22/12/2026.
+Para teste e produção (a voz final é a do Google: ver **Voz de teste e voz final**): `pt-BR-AntonioNeural` (edge-tts, já instalado no `PY`), aprovada pelo usuário em 22/12/2026.
 
 - É online: o texto da narração vai para a Microsoft. Isso está autorizado para roteiros de vídeo; com texto sigiloso ou com dados pessoais, pergunte antes ou use a Piper (também serve sem internet).
 - Código pronto (função `sintetizar`, corta o silêncio das pontas e gera WAV): `.claude/skills/studio-video-creation/exemplos/voz.py` (copiar a função para `fontes/` do vídeo).
