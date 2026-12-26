@@ -9,6 +9,8 @@ Fale com o usuário em português. **Regra da casa: se algo melhora a entrega, m
 
 O estúdio serve a vários canais, cada um com sua finalidade. Antes de produzir, descubra para qual canal é o vídeo e leia `canais/<nome>.md`; se não existir, crie a partir de `canais/_modelo.md` perguntando só o que falta. A seção de monetização do guia só vale quando a finalidade do canal for monetizar.
 
+**Geral ou do canal:** ao guardar um pedido do usuário, regra que serve a qualquer canal vai para esta skill; o que é de um canal (visual, voz, fecho, temas, duração, ritmo de publicação) vai para `canais/<nome>.md`. O perfil do canal não sobe para o GitHub, e nada dele entra na skill.
+
 Caminhos abaixo são relativos à raiz do projeto. `PY` = `D:\Edicao de video\exemplos18\py\Scripts\python.exe`.
 
 ## Painel (Backlot)
@@ -38,6 +40,20 @@ Faça só as perguntas que mudam o resultado (assunto, curto ou longo, há grava
 | 8. Som | Voz do usuário quando houver; senão a voz padrão do idioma (ver **Voz padrão**). Música com licença ou gerada em código. -14 LUFS | `media-use` |
 | 9. Revisão | Quadros em folha de contato, ritmo, texto, área segura; assistir a própria entrega | `motion-design`, `watch` no arquivo final, `impeccable` para telas em HTML |
 | 10. Entrega | MP4 + `.srt` em `saida/`; título, descrição com fontes e créditos; miniatura | |
+
+**Voz paga ou de cota limitada:** produza e ajuste o vídeo inteiro (roteiro, imagens, vídeos, quadros) com a voz gratuita. Só gere a voz final quando o vídeo estiver aprovado e faltar apenas o áudio.
+
+## Vídeos de explicação: imagens, dados e ritmo
+
+Vale para explicação, ciência, curiosidades, história explicada e afins. **Não vale** para narrativa (histórias de tribunal, relatos, contos) e outros formatos em que a história segura o público: neles, o perfil do canal diz como é o visual.
+
+- Dinâmico é **informação nova na tela**, não movimento: a cada frase entra um dado que explica o que a voz diz (número grande, comparação desenhada em escala, gráfico, lista, diagrama em passos) e ele vai se acumulando no quadro. A imagem não fica parada sem nada novo.
+- Não "dar movimento" com tela piscando, clarão entre cortes, tremor, zoom indo e voltando ou poeira. Fundo calmo, com zoom lento e discreto.
+- Use imagens que ajudam a entender: fotos reais de pessoa, lugar e coisa, mapas, desenhos antigos, esquemas. Use vídeos (filmagens e animações) quando explicarem melhor ou prenderem a atenção.
+- Fontes de licença livre (Wikimedia Commons, NASA, NOAA, ESA, domínio público, CC0, CC BY, CC BY-SA): pode baixar e usar sem perguntar a cada arquivo, conferindo a licença de cada um. Crédito na tela e na descrição; na entrega, informe arquivo, origem e licença.
+- Imagem de outro lugar ou momento leva legenda dizendo o que mostra.
+- Número que aparece na tela é conferido na fonte.
+- Antes de enviar, veja um quadro a cada 4 s: se a voz dá um dado e o quadro só tem imagem, título e legenda, falta informação.
 
 ## Motor
 

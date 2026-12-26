@@ -30,3 +30,7 @@ Vale para todo vídeo, longo e curto, de qualquer canal. Nunca produzir o vídeo
 4. Só então o longo e os curtos.
 
 Escolher gancho e miniatura não autoriza produzir tudo. Ao refazer um visual, gerar arquivos novos e manter os anteriores para comparar.
+
+## Geral ou do canal
+
+Regra que vale para qualquer canal vai para a skill `studio-video-creation`. Regra de um canal só (visual, voz, fecho, temas, duração) vai para o perfil dele em `canais/`, que não sobe para o GitHub.
